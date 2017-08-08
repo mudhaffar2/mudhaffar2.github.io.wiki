@@ -5,4 +5,4 @@
 - Boolean
 - Array
 - Object
-- Date
+- [[Date|Date]]
